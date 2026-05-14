@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/CMakeFiles/maboss-populate"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/CMakeFiles/maboss-populate.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/CMakeFiles/maboss-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-build.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-download.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-install.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-test.rule"
+		},
+		{
+			"file" : "/Users/heiland/git/adam_cmake/build/_deps/maboss-subbuild/maboss-populate-prefix/src/maboss-populate-stamp/maboss-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"maboss-populate"
+		],
+		"name" : "maboss-populate"
+	}
+}

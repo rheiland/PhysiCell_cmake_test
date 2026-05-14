@@ -1,0 +1,35 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/heiland/git/adam_cmake/build/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/BioFVM/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/core/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/custom_modules/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/modules/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/examples/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/addons/PhysiMeSS/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/asymmetric_division/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/biorobots/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/cancer_biorobots/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/cancer_immune/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/celltypes3/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/custom_division/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/episode/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/heterogeneity/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/immune_function/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/interactions/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/mechano/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/physimess/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/pred_prey_farmer/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/rules_sample/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/template/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/virus_macrophage/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects/worm/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/addons/PhysiBoSS/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects_intracellular/boolean/cancer_invasion/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects_intracellular/boolean/physiboss_cell_lines/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects_intracellular/boolean/template_BM/cmake_install.cmake",
+		"/Users/heiland/git/adam_cmake/build/sample_projects_intracellular/boolean/tutorial/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
